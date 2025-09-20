@@ -1,0 +1,66 @@
+.banner {
+  position: relative;
+  height: 70vh;
+  width: 90%;
+  background: url("../assets/img/banner.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  margin-bottom: 4rem;
+  border: 1px;
+  border-radius: 7px;
+}
+
+.banner-content {
+  /* background: rgba(246, 243, 243, 0.4); dark overlay */
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin-left: 25rem; 
+}
+
+.banner-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.banner-discount {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: rgb(123,174,40);
+
+}
+
+.banner-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.banner-btn {
+  background: rgb(123,174,40);
+  border: none;
+  color: white;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.banner-btn:hover {
+  background: rgb(16, 17, 30);
+}
+
+.banner-btn.arrow {
+  font-size: 1rem;
+  
+}
