@@ -1,0 +1,165 @@
+.deals-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 50px 40px;
+  background: #f9f9f9;
+}
+
+/* Common Card Style */
+.deal-card {
+  background: #fff;
+  /* border-radius: 10px; */
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.deal-card:hover {
+  border: 1px solid rgb(123,174,0) ;
+}
+
+
+
+.deal-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* List of Products */
+.deal-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.deal-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+/* .deal-item:hover {
+  transform: translateX(5px);
+} */
+.deal-item img {
+  width: 70px;
+  height: 70px;
+  /* border-radius: 8px; */
+  object-fit: cover;
+  
+}
+
+.deal-item img:hover{
+  border: 1px solid rgb(123,174,0);
+}
+
+
+.deal-info {
+  display: flex;
+  flex-direction: column;
+}
+.deal-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+.stars {
+  display: flex;
+  gap: 2px;
+  margin: 4px 0;
+}
+.price {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  align-items: center;
+}
+.price .new {
+  color: green;
+  font-weight: 600;
+}
+.price .old {
+  color: #888;
+  text-decoration: line-through;
+}
+
+/* Promo Card */
+/* .promo-card {
+  position: relative;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 20px;
+  min-height: 400px;
+  color: #fff;
+ 
+} */
+
+.promo-card {
+  position: relative;
+  background-size: cover;
+   background-position: center;
+  background-repeat: no-repeat; 
+  height: 400px;   /* adjust as needed */
+  display: flex;
+  justify-content: flex-start; /* horizontal alignment */
+  align-items: flex-start;     /* push content to the top */
+  padding: 20px;               /* space from the top edge */
+}
+
+
+
+
+
+
+.promo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: rgba(0,0,0,0.45); */
+  border-radius: 10px;
+}
+.promo-content {
+  position: relative;
+  text-align: center;
+  
+}
+.promo-content h4 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  color: white;
+}
+.promo-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: white;
+}
+.promo-content p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+/* Button */
+.shop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background: #fff;
+  color: green;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.shop-btn:hover {
+  background: green;
+  color: #fff;
+}
